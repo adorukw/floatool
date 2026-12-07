@@ -138,4 +138,4 @@ func _trim_history() -> void:
 
 
 func _api_key() -> String:
-	return "sk-1951ce2d66df4432b28c8238176d22e9"
+	return ""

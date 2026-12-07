@@ -11,7 +11,10 @@ config_version=5
 [application]
 
 config/name="Floatool"
+config/version="1.0.0"
 run/main_scene="uid://ddlebkl8rg37k"
+config/use_custom_user_dir=true
+config/custom_user_dir_name="floatool"
 config/features=PackedStringArray("4.7", "Forward Plus")
 boot_splash/bg_color=Color(0.14117648, 0.14117648, 0.14117648, 0)
 boot_splash/show_image=false
